@@ -10,17 +10,21 @@ Inspired by the official [Neo4j Recommendations Graph Example](https://github.co
 
 Traditional relational databases struggle with multi-hop recommendation queries (e.g., *"users who liked the same songs as me also listened to..."*) due to expensive `JOIN` operations. In a **graph database**, relationships are first-class citizens, making real-time traversals, similarity calculations, and community detection both intuitive and performant.
 
-### Modeling Decision: Why the `:Album` Node?
-Following a **query-driven modeling** approach, the `:Album` node was included alongside `:User`, `:Music`, `:Artist`, and `:Genre` because two core business questions rely directly on it:
-1. Recommending unlistened tracks from an album the user has already started listening to.
-2. Ranking the most successful albums by aggregated plays and likes.
-
 ---
 
 ## 🕸️ Graph Data Model
 
-![Graph Schema](images/schema.png)
-*(Replace this image with your `CALL db.schema.visualization()` export or an Arrows.app diagram.)*
+![Graph Schema](images/dio-neo4j-music-recommendation-graph.png)
+
+### Reference Cypher Pattern (Arrows.app)
+Below is the `MERGE` pattern exported directly from **Arrows.app**, illustrating the full graph schema at a glance:
+
+```cypher
+MERGE (n0:User {id: "", name: "", age: "", country: ""})-[:LIKED {timestamp: "", rating: ""}]->(n2:Music {id: "", title: "", duration: "", release_year: ""})<-[:LISTENED {play_count: "", last_listened: ""}]-(n0)-[:FOLLOWS {since: ""}]->(n1:Artist {id: "", name: ""})-[:PERFORMED]->(n2)-[:BELONGS_TO]->(:Genre {name: ""})
+MERGE (n1)-[:RELEASED]->(:Album {id: "", title: "", release_year: ""})-[:CONTAINS]->(n2)
+```
+
+
 
 ### Nodes (Labels)
 * `(:User {id, name, age, country})`
@@ -95,6 +99,20 @@ neo4j-music-recommendation/
 - Similarity — Node Similarity: Which users have the most similar musical taste to mine?
 - Communities — Louvain: Which musical "tribes" or clusters naturally emerge on the platform?
 - Pathfinding — Shortest Path: What is the shortest connection between two artists, or between a user and an undiscovered track (explainable recommendations)?
+
+---
+
+## Architectural Decisions
+
+### Modeling Decision: Why the `:Album` Node?
+
+Following a **query-driven modeling** approach, the `:Album` node was included alongside `:User`, `:Music`, `:Artist`, and `:Genre` because two core business questions rely directly on it:
+1. Recommending unlistened tracks from an album the user has already started listening to.
+2. Ranking the most successful albums by aggregated plays and likes.
+
+### Architectural Note (Idempotent Loading Best Practice):
+
+While MERGE was chosen over CREATE (which duplicates data on re-runs) and MATCH (which only queries existing data), the chained pattern above is best suited as a schema blueprint or for inserting a single test record. For bulk importing the 8 CSV files, matching on all properties at once can create duplicates if any single property changes (e.g., an updated play_count). In cypher/load_data.cypher, I follow Neo4j best practices: creating uniqueness constraints, running MERGE strictly on each node's unique key (id or name), and populating remaining attributes with SET.
 
 ---
 
