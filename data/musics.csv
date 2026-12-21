@@ -1,0 +1,213 @@
+id,title,duration,release_year,album_id,artist_id,genre
+MUS_001,Bohemian Rhapsody,354,1975,ALB_001,ART_001,Rock
+MUS_002,Love of My Life,217,1975,ALB_001,ART_001,Rock
+MUS_003,You're My Best Friend,170,1975,ALB_001,ART_001,Rock
+MUS_004,I'm in Love with My Car,185,1975,ALB_001,ART_001,Rock
+MUS_005,Death on Two Legs,223,1975,ALB_001,ART_001,Rock
+MUS_006,'39,211,1975,ALB_001,ART_001,Rock
+MUS_007,We Will Rock You,122,1977,ALB_002,ART_001,Rock
+MUS_008,We Are the Champions,179,1977,ALB_002,ART_001,Rock
+MUS_009,Spread Your Wings,274,1977,ALB_002,ART_001,Rock
+MUS_010,Sheer Heart Attack,207,1977,ALB_002,ART_001,Rock
+MUS_011,Time,413,1973,ALB_003,ART_002,Rock
+MUS_012,Money,382,1973,ALB_003,ART_002,Rock
+MUS_013,Us and Them,469,1973,ALB_003,ART_002,Rock
+MUS_014,Brain Damage,226,1973,ALB_003,ART_002,Rock
+MUS_015,Eclipse,123,1973,ALB_003,ART_002,Rock
+MUS_016,Shine On You Crazy Diamond,810,1975,ALB_004,ART_002,Rock
+MUS_017,Welcome to the Machine,451,1975,ALB_004,ART_002,Rock
+MUS_018,Have a Cigar,307,1975,ALB_004,ART_002,Rock
+MUS_019,Wish You Were Here,334,1975,ALB_004,ART_002,Rock
+MUS_020,Black Dog,296,1971,ALB_005,ART_003,Rock
+MUS_021,Rock and Roll,220,1971,ALB_005,ART_003,Rock
+MUS_022,Stairway to Heaven,482,1971,ALB_005,ART_003,Rock
+MUS_023,Going to California,211,1971,ALB_005,ART_003,Rock
+MUS_024,When the Levee Breaks,427,1971,ALB_005,ART_003,Rock
+MUS_025,Everlong,250,1997,ALB_006,ART_004,Rock
+MUS_026,My Hero,260,1997,ALB_006,ART_004,Rock
+MUS_027,Monkey Wrench,231,1997,ALB_006,ART_004,Rock
+MUS_028,Walking After You,303,1997,ALB_006,ART_004,Rock
+MUS_029,Tempo Perdido,302,1986,ALB_007,ART_005,Rock
+MUS_030,Eduardo e Mônica,272,1986,ALB_007,ART_005,Rock
+MUS_031,Quase Sem Querer,284,1986,ALB_007,ART_005,Rock
+MUS_032,Índios,263,1986,ALB_007,ART_005,Rock
+MUS_033,Andrea Doria,294,1986,ALB_007,ART_005,Rock
+MUS_034,Wanna Be Startin' Somethin',363,1982,ALB_008,ART_006,Pop
+MUS_035,Thriller,357,1982,ALB_008,ART_006,Pop
+MUS_036,Beat It,258,1982,ALB_008,ART_006,Pop
+MUS_037,Billie Jean,294,1982,ALB_008,ART_006,Pop
+MUS_038,Human Nature,246,1982,ALB_008,ART_006,Pop
+MUS_039,P.Y.T. (Pretty Young Thing),239,1982,ALB_008,ART_006,Pop
+MUS_040,Don't Start Now,183,2020,ALB_009,ART_007,Pop
+MUS_041,Physical,193,2020,ALB_009,ART_007,Pop
+MUS_042,Levitating,203,2020,ALB_009,ART_007,Pop
+MUS_043,Break My Heart,221,2020,ALB_009,ART_007,Pop
+MUS_044,Hallucinate,208,2020,ALB_009,ART_007,Pop
+MUS_045,Blank Space,231,2014,ALB_010,ART_008,Pop
+MUS_046,Style,231,2014,ALB_010,ART_008,Pop
+MUS_047,Shake It Off,219,2014,ALB_010,ART_008,Pop
+MUS_048,Wildest Dreams,220,2014,ALB_010,ART_008,Pop
+MUS_049,Bad Blood,211,2014,ALB_010,ART_008,Pop
+MUS_050,New Romantics,230,2014,ALB_010,ART_008,Pop
+MUS_051,Blinding Lights,200,2020,ALB_011,ART_009,Pop
+MUS_052,Save Your Tears,215,2020,ALB_011,ART_009,Pop
+MUS_053,Heartless,198,2020,ALB_011,ART_009,Pop
+MUS_054,In Your Eyes,237,2020,ALB_011,ART_009,Pop
+MUS_055,After Hours,361,2020,ALB_011,ART_009,Pop
+MUS_056,Watermelon Sugar,174,2019,ALB_012,ART_010,Pop
+MUS_057,Adore You,207,2019,ALB_012,ART_010,Pop
+MUS_058,Golden,208,2019,ALB_012,ART_010,Pop
+MUS_059,Falling,240,2019,ALB_012,ART_010,Pop
+MUS_060,Sign of the Times,340,2019,ALB_012,ART_010,Pop
+MUS_061,Do I Wanna Know?,272,2013,ALB_013,ART_011,Indie / Alternative
+MUS_062,R U Mine?,201,2013,ALB_013,ART_011,Indie / Alternative
+MUS_063,Arabella,207,2013,ALB_013,ART_011,Indie / Alternative
+MUS_064,Why'd You Only Call Me When You're High?,161,2013,ALB_013,ART_011,Indie / Alternative
+MUS_065,Snap Out of It,193,2013,ALB_013,ART_011,Indie / Alternative
+MUS_066,I Wanna Be Yours,183,2013,ALB_013,ART_011,Indie / Alternative
+MUS_067,Let It Happen,467,2015,ALB_014,ART_012,Indie / Alternative
+MUS_068,The Less I Know the Better,216,2015,ALB_014,ART_012,Indie / Alternative
+MUS_069,Eventually,318,2015,ALB_014,ART_012,Indie / Alternative
+MUS_070,"New Person, Same Old Mistakes",363,2015,ALB_014,ART_012,Indie / Alternative
+MUS_071,Yes I'm Changing,270,2015,ALB_014,ART_012,Indie / Alternative
+MUS_072,Airbag,284,1997,ALB_015,ART_013,Indie / Alternative
+MUS_073,Paranoid Android,387,1997,ALB_015,ART_013,Indie / Alternative
+MUS_074,Subterranean Homesick Alien,267,1997,ALB_015,ART_013,Indie / Alternative
+MUS_075,Exit Music (For a Film),264,1997,ALB_015,ART_013,Indie / Alternative
+MUS_076,Karma Police,261,1997,ALB_015,ART_013,Indie / Alternative
+MUS_077,No Surprises,229,1997,ALB_015,ART_013,Indie / Alternative
+MUS_078,Is This It,150,2001,ALB_016,ART_014,Indie / Alternative
+MUS_079,Last Nite,193,2001,ALB_016,ART_014,Indie / Alternative
+MUS_080,Someday,183,2001,ALB_016,ART_014,Indie / Alternative
+MUS_081,Hard to Explain,224,2001,ALB_016,ART_014,Indie / Alternative
+MUS_082,Barely Legal,234,2001,ALB_016,ART_014,Indie / Alternative
+MUS_083,Feel Good Inc.,221,2005,ALB_017,ART_015,Indie / Alternative
+MUS_084,DARE,245,2005,ALB_017,ART_015,Indie / Alternative
+MUS_085,Dirty Harry,230,2005,ALB_017,ART_015,Indie / Alternative
+MUS_086,El Mañana,230,2005,ALB_017,ART_015,Indie / Alternative
+MUS_087,Kids with Guns,225,2005,ALB_017,ART_015,Indie / Alternative
+MUS_088,"Bitch, Don't Kill My Vibe",310,2012,ALB_018,ART_016,Hip-Hop / Rap
+MUS_089,Backseat Freestyle,212,2012,ALB_018,ART_016,Hip-Hop / Rap
+MUS_090,Money Trees,386,2012,ALB_018,ART_016,Hip-Hop / Rap
+MUS_091,m.A.A.d city,350,2012,ALB_018,ART_016,Hip-Hop / Rap
+MUS_092,Swimming Pools (Drank),313,2012,ALB_018,ART_016,Hip-Hop / Rap
+MUS_093,"Capítulo 4, Versículo 3",488,1997,ALB_019,ART_017,Hip-Hop / Rap
+MUS_094,Diário de um Detento,451,1997,ALB_019,ART_017,Hip-Hop / Rap
+MUS_095,Tô Ouvindo Alguém Me Chamar,672,1997,ALB_019,ART_017,Hip-Hop / Rap
+MUS_096,Mágico de Oz,456,1997,ALB_019,ART_017,Hip-Hop / Rap
+MUS_097,Fórmula Mágica da Paz,640,1997,ALB_019,ART_017,Hip-Hop / Rap
+MUS_098,Good Morning,195,2007,ALB_020,ART_018,Hip-Hop / Rap
+MUS_099,Stronger,311,2007,ALB_020,ART_018,Hip-Hop / Rap
+MUS_100,Flashing Lights,237,2007,ALB_020,ART_018,Hip-Hop / Rap
+MUS_101,Homecoming,203,2007,ALB_020,ART_018,Hip-Hop / Rap
+MUS_102,Can't Tell Me Nothing,271,2007,ALB_020,ART_018,Hip-Hop / Rap
+MUS_103,Principia,355,2019,ALB_021,ART_019,Hip-Hop / Rap
+MUS_104,A Ordem Natural das Coisas,271,2019,ALB_021,ART_019,Hip-Hop / Rap
+MUS_105,Pequenas Alegrias da Vida Adulta,290,2019,ALB_021,ART_019,Hip-Hop / Rap
+MUS_106,AmarElo,318,2019,ALB_021,ART_019,Hip-Hop / Rap
+MUS_107,Quem Tem um Amigo (Tem Tudo),230,2019,ALB_021,ART_019,Hip-Hop / Rap
+MUS_108,Hey Ya!,235,2003,ALB_022,ART_020,Hip-Hop / Rap
+MUS_109,Roses,369,2003,ALB_022,ART_020,Hip-Hop / Rap
+MUS_110,The Way You Move,234,2003,ALB_022,ART_020,Hip-Hop / Rap
+MUS_111,Ms. Jackson,270,2003,ALB_022,ART_020,Hip-Hop / Rap
+MUS_112,Prototype,326,2003,ALB_022,ART_020,Hip-Hop / Rap
+MUS_113,Give Life Back to Music,275,2013,ALB_023,ART_021,Electronic / Dance
+MUS_114,Instant Crush,337,2013,ALB_023,ART_021,Electronic / Dance
+MUS_115,Lose Yourself to Dance,353,2013,ALB_023,ART_021,Electronic / Dance
+MUS_116,Get Lucky,369,2013,ALB_023,ART_021,Electronic / Dance
+MUS_117,Touch,498,2013,ALB_023,ART_021,Electronic / Dance
+MUS_118,Contact,381,2013,ALB_023,ART_021,Electronic / Dance
+MUS_119,One More Time,320,2001,ALB_024,ART_021,Electronic / Dance
+MUS_120,Aerodynamic,212,2001,ALB_024,ART_021,Electronic / Dance
+MUS_121,Digital Love,301,2001,ALB_024,ART_021,Electronic / Dance
+MUS_122,"Harder, Better, Faster, Stronger",224,2001,ALB_024,ART_021,Electronic / Dance
+MUS_123,Around the World,429,2001,ALB_024,ART_021,Electronic / Dance
+MUS_124,Wake Me Up,247,2013,ALB_025,ART_022,Electronic / Dance
+MUS_125,Hey Brother,255,2013,ALB_025,ART_022,Electronic / Dance
+MUS_126,Addicted to You,148,2013,ALB_025,ART_022,Electronic / Dance
+MUS_127,You Make Me,233,2013,ALB_025,ART_022,Electronic / Dance
+MUS_128,Dear Boy,479,2013,ALB_025,ART_022,Electronic / Dance
+MUS_129,Feel So Close,206,2012,ALB_026,ART_023,Electronic / Dance
+MUS_130,We Found Love,215,2012,ALB_026,ART_023,Electronic / Dance
+MUS_131,Sweet Nothing,212,2012,ALB_026,ART_023,Electronic / Dance
+MUS_132,Summer,222,2012,ALB_026,ART_023,Electronic / Dance
+MUS_133,I Need Your Love,234,2012,ALB_026,ART_023,Electronic / Dance
+MUS_134,Hear Me Now,192,2021,ALB_027,ART_024,Electronic / Dance
+MUS_135,Never Let Me Go,180,2021,ALB_027,ART_024,Electronic / Dance
+MUS_136,Ocean,190,2021,ALB_027,ART_024,Electronic / Dance
+MUS_137,Favela,188,2021,ALB_027,ART_024,Electronic / Dance
+MUS_138,Piece of Your Heart,152,2021,ALB_027,ART_024,Electronic / Dance
+MUS_139,Águas de Março,212,1974,ALB_028,ART_025,MPB / Bossa Nova
+MUS_140,Pois É,104,1974,ALB_028,ART_025,MPB / Bossa Nova
+MUS_141,Só Tinha de Ser com Você,229,1974,ALB_028,ART_025,MPB / Bossa Nova
+MUS_142,Corcovado,236,1974,ALB_028,ART_025,MPB / Bossa Nova
+MUS_143,Triste,160,1974,ALB_028,ART_025,MPB / Bossa Nova
+MUS_144,Inútil Paisagem,188,1974,ALB_028,ART_025,MPB / Bossa Nova
+MUS_145,Deus Lhe Pague,200,1971,ALB_029,ART_026,MPB / Bossa Nova
+MUS_146,Cotidiano,169,1971,ALB_029,ART_026,MPB / Bossa Nova
+MUS_147,Construção,384,1971,ALB_029,ART_026,MPB / Bossa Nova
+MUS_148,Valsinha,120,1971,ALB_029,ART_026,MPB / Bossa Nova
+MUS_149,Olha Maria,235,1971,ALB_029,ART_026,MPB / Bossa Nova
+MUS_150,You Don't Know Me,231,1972,ALB_030,ART_027,MPB / Bossa Nova
+MUS_151,Nine Out of Ten,295,1972,ALB_030,ART_027,MPB / Bossa Nova
+MUS_152,Triste Bahia,574,1972,ALB_030,ART_027,MPB / Bossa Nova
+MUS_153,It's a Long Way,368,1972,ALB_030,ART_027,MPB / Bossa Nova
+MUS_154,Mora na Filosofia,374,1972,ALB_030,ART_027,MPB / Bossa Nova
+MUS_155,Amiga da Minha Mulher,248,2011,ALB_031,ART_028,MPB / Bossa Nova
+MUS_156,Burguesinha,268,2011,ALB_031,ART_028,MPB / Bossa Nova
+MUS_157,Mina do Condomínio,403,2011,ALB_031,ART_028,MPB / Bossa Nova
+MUS_158,Tive Razão,262,2011,ALB_031,ART_028,MPB / Bossa Nova
+MUS_159,Quem Não Quer Sou Eu,292,2011,ALB_031,ART_028,MPB / Bossa Nova
+MUS_160,Samurai,288,1982,ALB_032,ART_029,MPB / Bossa Nova
+MUS_161,Pétala,284,1982,ALB_032,ART_029,MPB / Bossa Nova
+MUS_162,Açaí,281,1982,ALB_032,ART_029,MPB / Bossa Nova
+MUS_163,Sina,275,1982,ALB_032,ART_029,MPB / Bossa Nova
+MUS_164,Se...,286,1982,ALB_032,ART_029,MPB / Bossa Nova
+MUS_165,So What,562,1959,ALB_033,ART_030,Jazz
+MUS_166,Freddie Freeloader,589,1959,ALB_033,ART_030,Jazz
+MUS_167,Blue in Green,337,1959,ALB_033,ART_030,Jazz
+MUS_168,All Blues,693,1959,ALB_033,ART_030,Jazz
+MUS_169,Flamenco Sketches,566,1959,ALB_033,ART_030,Jazz
+MUS_170,Acknowledgement,462,1965,ALB_034,ART_031,Jazz
+MUS_171,Resolution,439,1965,ALB_034,ART_031,Jazz
+MUS_172,Pursuance,641,1965,ALB_034,ART_031,Jazz
+MUS_173,Psalm,425,1965,ALB_034,ART_031,Jazz
+MUS_174,Blue Rondo à la Turk,404,1959,ALB_035,ART_032,Jazz
+MUS_175,Take Five,324,1959,ALB_035,ART_032,Jazz
+MUS_176,Three to Get Ready,324,1959,ALB_035,ART_032,Jazz
+MUS_177,Kathy's Waltz,289,1959,ALB_035,ART_032,Jazz
+MUS_178,Gloria's Step,369,1961,ALB_036,ART_033,Jazz
+MUS_179,My Man's Gone Now,382,1961,ALB_036,ART_033,Jazz
+MUS_180,Solar,533,1961,ALB_036,ART_033,Jazz
+MUS_181,Alice in Wonderland,514,1961,ALB_036,ART_033,Jazz
+MUS_182,Jade Visions,224,1961,ALB_036,ART_033,Jazz
+MUS_183,Rehab,214,2006,ALB_037,ART_034,Jazz
+MUS_184,You Know I'm No Good,257,2006,ALB_037,ART_034,Jazz
+MUS_185,Back to Black,241,2006,ALB_037,ART_034,Jazz
+MUS_186,Love Is a Losing Game,155,2006,ALB_037,ART_034,Jazz
+MUS_187,Tears Dry on Their Own,186,2006,ALB_037,ART_034,Jazz
+MUS_188,Battery,312,1986,ALB_038,ART_035,Metal
+MUS_189,Master of Puppets,515,1986,ALB_038,ART_035,Metal
+MUS_190,Welcome Home (Sanitarium),387,1986,ALB_038,ART_035,Metal
+MUS_191,Orion,507,1986,ALB_038,ART_035,Metal
+MUS_192,Disposable Heroes,497,1986,ALB_038,ART_035,Metal
+MUS_193,Children of the Damned,275,1982,ALB_039,ART_036,Metal
+MUS_194,The Prisoner,360,1982,ALB_039,ART_036,Metal
+MUS_195,The Number of the Beast,290,1982,ALB_039,ART_036,Metal
+MUS_196,Run to the Hills,233,1982,ALB_039,ART_036,Metal
+MUS_197,Hallowed Be Thy Name,431,1982,ALB_039,ART_036,Metal
+MUS_198,War Pigs,477,1970,ALB_040,ART_037,Metal
+MUS_199,Paranoid,168,1970,ALB_040,ART_037,Metal
+MUS_200,Planet Caravan,272,1970,ALB_040,ART_037,Metal
+MUS_201,Iron Man,356,1970,ALB_040,ART_037,Metal
+MUS_202,Fairies Wear Boots,375,1970,ALB_040,ART_037,Metal
+MUS_203,Prison Song,201,2001,ALB_041,ART_038,Metal
+MUS_204,Chop Suey!,210,2001,ALB_041,ART_038,Metal
+MUS_205,Toxicity,219,2001,ALB_041,ART_038,Metal
+MUS_206,Aerials,235,2001,ALB_041,ART_038,Metal
+MUS_207,ATWA,176,2001,ALB_041,ART_038,Metal
+MUS_208,Spread Your Fire,265,2004,ALB_042,ART_039,Metal
+MUS_209,Angels and Demons,251,2004,ALB_042,ART_039,Metal
+MUS_210,Waiting Silence,295,2004,ALB_042,ART_039,Metal
+MUS_211,Wishing Well,239,2004,ALB_042,ART_039,Metal
+MUS_212,The Temple of Hate,313,2004,ALB_042,ART_039,Metal

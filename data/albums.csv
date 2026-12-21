@@ -1,0 +1,43 @@
+id,title,release_year,artist_id
+ALB_001,A Night at the Opera,1975,ART_001
+ALB_002,News of the World,1977,ART_001
+ALB_003,The Dark Side of the Moon,1973,ART_002
+ALB_004,Wish You Were Here,1975,ART_002
+ALB_005,Led Zeppelin IV,1971,ART_003
+ALB_006,The Colour and the Shape,1997,ART_004
+ALB_007,Dois,1986,ART_005
+ALB_008,Thriller,1982,ART_006
+ALB_009,Future Nostalgia,2020,ART_007
+ALB_010,1989,2014,ART_008
+ALB_011,After Hours,2020,ART_009
+ALB_012,Fine Line,2019,ART_010
+ALB_013,AM,2013,ART_011
+ALB_014,Currents,2015,ART_012
+ALB_015,OK Computer,1997,ART_013
+ALB_016,Is This It,2001,ART_014
+ALB_017,Demon Days,2005,ART_015
+ALB_018,"good kid, m.A.A.d city",2012,ART_016
+ALB_019,Sobrevivendo no Inferno,1997,ART_017
+ALB_020,Graduation,2007,ART_018
+ALB_021,AmarElo,2019,ART_019
+ALB_022,Speakerboxxx/The Love Below,2003,ART_020
+ALB_023,Random Access Memories,2013,ART_021
+ALB_024,Discovery,2001,ART_021
+ALB_025,True,2013,ART_022
+ALB_026,18 Months,2012,ART_023
+ALB_027,Alok & Friends,2021,ART_024
+ALB_028,Elis & Tom,1974,ART_025
+ALB_029,Construção,1971,ART_026
+ALB_030,Transa,1972,ART_027
+ALB_031,Músicas para Churrasco Vol. 1,2011,ART_028
+ALB_032,Luz,1982,ART_029
+ALB_033,Kind of Blue,1959,ART_030
+ALB_034,A Love Supreme,1965,ART_031
+ALB_035,Time Out,1959,ART_032
+ALB_036,Sunday at the Village Vanguard,1961,ART_033
+ALB_037,Back to Black,2006,ART_034
+ALB_038,Master of Puppets,1986,ART_035
+ALB_039,The Number of the Beast,1982,ART_036
+ALB_040,Paranoid,1970,ART_037
+ALB_041,Toxicity,2001,ART_038
+ALB_042,Temple of Shadows,2004,ART_039
