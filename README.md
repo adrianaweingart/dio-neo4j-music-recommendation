@@ -1,6 +1,6 @@
 # Graph-Based Music Recommendation System (Neo4j & Cypher)
 
-Graph-based music recommendation system built with **Neo4j**, **Cypher**, and the **Graph Data Science (GDS)** library as the final project for the **DIO Neo4j Professional Certification** bootcamp.
+Graph-based music recommendation system built with **Neo4j**, **Cypher** as the final project for the **DIO Neo4j Professional Certification** bootcamp.
 
 Inspired by the official [Neo4j Recommendations Graph Example](https://github.com/neo4j-graph-examples/recommendations/tree/main), this project adapts collaborative filtering, content-based filtering, and graph algorithms to the music domain using a realistic synthetic dataset.
 
@@ -79,7 +79,7 @@ neo4j-music-recommendation/
 
 ## 🚀 How to Run
 
-1. Create a Neo4j instance (Neo4j Desktop or Neo4j AuraDB) with the Graph Data Science (GDS) plugin enabled.
+1. Create a Neo4j instance (Neo4j Desktop or Neo4j AuraDB).
 2. Copy the CSV files from `data/` into your Neo4j database's `import/` folder (or host them via raw GitHub URLs for `LOAD CSV`).
 3. Run the load script `cypher/load_data.cypher` to create uniqueness constraints and import all nodes and relationships.
 4. Explore the recommendations by running the queries in `cypher/` and viewing the graph results in Neo4j Browser or Bloom.
@@ -91,14 +91,29 @@ neo4j-music-recommendation/
 
 ## ❓ Business Questions & Results
 
-- Which tracks did users who liked the same songs as me also listen to (that I haven't heard yet)?
-- Which tracks by other artists share the same genres as the songs I listen to the most?
-- Which other tracks can be recommended from an album the user has already started listening to?
-- Which albums achieved the highest engagement (total plays and likes)?
-- Which artists or tracks are the most influential in the network?
-- Which users have the most similar musical taste to mine?
-- Which musical "tribes" or clusters naturally emerge on the platform?
-- Shortest Path: What is the shortest connection between two artists, or between a user and an undiscovered track (explainable recommendations)?
+1. **Collaborative Filtering:** *Which tracks did users who liked the same songs as me also listen to (that I haven't heard yet)?*
+![Collaborative Filtering](images/1_query_collaborative.png)
+
+2. **Content-Based Filtering:** *Which tracks by other artists share the same genres as the songs I listen to the most?*
+![Content-Based Filtering](images/2_query_content_based.png)
+
+3. **Album Discovery:** *Which other tracks can be recommended from an album the user has already started listening to?*
+![Album Discovery](images/3_query_album_rec.png)
+  
+4. **Top Albums:** *Which albums achieved the highest engagement (total plays and likes)?*
+![Top Albums](images/4_uery_top_albums.png)
+  
+5. **Most Influential / Popular Artists:** *Which artists are the most influential or popular in the network?*
+![Influence](images/5_query_influence.png)
+   
+6. **Musical Taste Similarity (Jaccard):** *Which users have the most similar musical taste to mine?*
+![Similarity](images/6_query_similarity.png)
+ 
+7. **Musical "Tribes" by Dominant Genre:** *Which musical "tribes" or clusters naturally emerge on the platform?*
+![Musical Tribes](images/7_query_tribes.png)
+
+8. **Shortest Path:** *What is the shortest connection between a user and an undiscovered track?*
+!{Shortest Path](images/8_query_shortest_path.png)
 
 ---
 
@@ -118,7 +133,14 @@ While MERGE was chosen over CREATE (which duplicates data on re-runs) and MATCH 
 
 ## 🛠️ Challenges & Troubleshooting
 
-<tbc>
+* **Loading CSVs from GitHub & Working on iPad:** Initially, I tried setting up the database from an iPad and running `LOAD CSV` directly against the raw GitHub URLs, but I was unable to get AuraDB to read the external CSV files (I did not investigate the exact root cause further). As a workaround, I uploaded the files into the Neo4j **Data Importer** and mapped the schema manually. Creating the nodes worked fine on the iPad, but connecting the relationships via touch input was not possible in the visual canvas. Moving to a Windows environment resolved this completely, allowing me to finish mapping the relationships and load the full graph.
+* **Pure Cypher Instead of Graph Data Science (GDS):** My original plan was to answer the analytical business questions using the **GDS** library (PageRank, Node Similarity, Louvain, and Shortest Path). However, since I have not yet finished studying GDS—and ran into a few errors while attempting to run projections that I expect to understand better as I progress—I decided to keep this version 100% in **pure Cypher**.
+  * *Trade-offs & Limitations:*
+    * **Influence (vs. PageRank):** Measured locally by engagement volume (`play_count`, likes, and followers) rather than recursive network centrality.
+    * **Similarity (vs. Node Similarity):** Calculated with exact **Jaccard Similarity** directly in Cypher, which works smoothly on this small dataset but would not scale like GDS's in-memory projections.
+    * **Musical Tribes (vs. Louvain):** Users are grouped by their dominant listening genre instead of discovering unsupervised communities based on graph topology.
+    * **Shortest Path:** Handled natively with Cypher's built-in `shortestPath()` function.
+  * *Future Work:* Revisit the GDS implementations once I complete my studies on the library.
 
 ---
 
