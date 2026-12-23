@@ -85,9 +85,6 @@ neo4j-music-recommendation/
 4. Explore the recommendations by running the queries in `cypher/` and viewing the graph results in Neo4j Browser or Bloom.
 
 ---
-> **Note (Work in Progress):**
-> All Cypher scripts, GDS projections, uniqueness constraints, and the synthetic dataset are complete and ready to run. Screenshots from Neo4j Browser/Bloom will be uploaded to `images/` in a follow-up update, as my current environment does not allow access to Neo4j AuraDB.
----
 
 ## ❓ Business Questions & Results
 
