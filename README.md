@@ -91,17 +91,14 @@ neo4j-music-recommendation/
 
 ## ❓ Business Questions & Results
 
-1. Relationship-Based Queries (Cypher)
-- Collaborative Filtering: Which tracks did users who liked the same songs as me also listen to (that I haven't heard yet)?
-- Content-Based Filtering: Which tracks by other artists share the same genres as the songs I listen to the most?
-- Album Discovery: Which other tracks can be recommended from an album the user has already started listening to?
-- Top Albums: Which albums achieved the highest engagement (total plays and likes)?
-
-2. Graph Data Science (GDS)
-- Centrality — PageRank: Which artists or tracks are the most influential in the network?
-- Similarity — Node Similarity: Which users have the most similar musical taste to mine?
-- Communities — Louvain: Which musical "tribes" or clusters naturally emerge on the platform?
-- Pathfinding — Shortest Path: What is the shortest connection between two artists, or between a user and an undiscovered track (explainable recommendations)?
+- Which tracks did users who liked the same songs as me also listen to (that I haven't heard yet)?
+- Which tracks by other artists share the same genres as the songs I listen to the most?
+- Which other tracks can be recommended from an album the user has already started listening to?
+- Which albums achieved the highest engagement (total plays and likes)?
+- Which artists or tracks are the most influential in the network?
+- Which users have the most similar musical taste to mine?
+- Which musical "tribes" or clusters naturally emerge on the platform?
+- Shortest Path: What is the shortest connection between two artists, or between a user and an undiscovered track (explainable recommendations)?
 
 ---
 
