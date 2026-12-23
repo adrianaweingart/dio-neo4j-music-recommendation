@@ -110,7 +110,7 @@ neo4j-music-recommendation/
 ![Musical Tribes](images/7_query_tribes.png)
 
 8. **Shortest Path:** *What is the shortest connection between a user and an undiscovered track?*
-!{Shortest Path](images/8_query_shortest_path.png)
+![Shortest Path](images/8_query_shortest_path.png)
 
 ---
 
